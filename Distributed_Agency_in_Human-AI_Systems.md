@@ -693,7 +693,7 @@ Five dimensions (data protection, talent rights, guild requirements, training-da
 | **Training Data Licensing** | WGA (2026 MBA, Art. 72) / SAG-AFTRA (2026 TV/Theatrical §64.1.D) | When can covered material or performances be licensed to train commercial GAI? | Notice and bargaining obligations to the relevant guild |
 | **International (EU AI Act)** | European Commission | Is output marked as AI-generated? | Disclosure and labeling requirements |
 
-Each dimension independently constrains which agency levels (L0-L5) are permissible. The intersection of all five determines what's actually allowed for any given project. The training-data axis is structurally parallel to production-authorship compliance but governs a separate workflow: any license of covered literary material (WGA) or covered performances (SAG-AFTRA) to non-affiliated third parties for the purpose of training a public-facing, commercially available GAI system triggers written notice to the union and an obligation to meet and discuss remuneration on request.
+Each dimension independently constrains which agency levels (L0-L5) are permissible. The intersection of all five determines what's actually allowed for any given project. The training-data axis is structurally parallel to production-authorship compliance but governs a separate workflow: any license of covered literary material (WGA) or covered performances (SAG-AFTRA) to non-affiliated third parties for the purpose of training a public-facing, commercially available GAI system triggers written notice to the union and an obligation to meet and discuss remuneration on request. Whether training itself requires a license as a matter of copyright law is a separate, contested question — the United States' September 2026 Statement of Interest in the consolidated OpenAI copyright litigation argues that LLM training on copyrighted works is fair use — but the guild obligations are contractual and bind regardless of how that question resolves.
 
 ---
 
@@ -974,6 +974,7 @@ Agency is a dial, not a switch. The dial setting determines everything else.
 - WGA Minimum Basic Agreement, AI Provisions (2023)
 - 2026 WGA–AMPTP Theatrical and Television Basic Agreement (Memorandum of Agreement, April 4, 2026), Item 15
 - Motion Picture Association & ByteDance, Memorandum of Understanding on IP protection for AI video and image generation models (announced August 17, 2026; terms not publicly disclosed)
+- Statement of Interest of the United States, *In re OpenAI, Inc. Copyright Infringement Litigation*, No. 25-md-3143 (SHS) (S.D.N.Y. Sept. 1, 2026), ECF No. 1682 (arguing LLM training on copyrighted works is fair use; filed under 28 U.S.C. § 517)
 - GDPR Article 32: Security of Processing
 - SOC 2 Type II Compliance Standards (AICPA)
 
