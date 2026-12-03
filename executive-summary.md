@@ -2,11 +2,11 @@
 
 ## Distributed Agency in Human-AI Systems
 
-**Author:** Mark Ghuneim | **Organization:** Narrative.new | **Version:** 1.5 | August 2026
+**Author:** Mark Ghuneim | **Organization:** Narrative.new | **Version:** 1.6 | December 2026
 
 ---
 
-> *A note on copyright: the three-zone model reflects current US Copyright Office guidance — the Zarya of the Dawn registration, the March 2023 statement of policy on AI-generated works, and the 2025 AI report on copyrightability. Copyright law in this area is actively evolving and varies by jurisdiction. This document offers a strategic and operational framework, not legal advice. For specific registration decisions, consult counsel or the published guidance directly.*
+> *A note on copyright: the three-zone model reflects current US Copyright Office guidance — the Zarya of the Dawn registration, the March 2023 statement of policy on AI-generated works, and the 2025 AI report on copyrightability — alongside federal case law through December 2026. Copyright law in this area is actively evolving and varies by jurisdiction. This document offers a strategic and operational framework, not legal advice. For specific registration decisions, consult counsel or the published guidance directly.*
 
 ---
 
@@ -42,17 +42,17 @@ The boundary between L4 and L3 is the professional safe harbor where professiona
 
 ## Two Levels of Measurement
 
-The framework distinguishes between **interaction agency** (a single prompt-response) and **work agency** (the cumulative creative process). A screenwriter who spends 200 hours on a project—with 60% of that time at L4-L5 on concept, structure, and characters—shouldn't be scored by the 15 hours of L2 dialogue polish. Work-level assessment captures the full picture.
+The framework distinguishes between **interaction agency** (a single prompt-response) and **work agency** (the cumulative creative process). A screenwriter who spends 200 hours on a project—carrying 55% of creative weight on concept, structure, and characters (and 125 hours, or 62.5% of total time, at L4-L5 including outline and revision)—shouldn't be scored by the 15 hours of L2 dialogue polish. Work-level assessment captures the full picture.
 
 ## The Compliance Landscape
 
 Five dimensions operate simultaneously on every professional AI-assisted production:
 
 1. **Data Protection:** What can the AI see? Gates infrastructure requirements.
-2. **Talent Rights:** Whose likeness is involved? Gates consent protocols.
-3. **Guild Compliance:** Who gets credit? Gates permissible agency levels.
-4. **Training-Data Licensing:** Is covered material training commercial GAI? Gates notice and bargaining obligations (WGA 2026 MBA; SAG-AFTRA §39.L).
-5. **International Regulation (EU AI Act):** Is output marked? Gates disclosure requirements.
+2. **Talent Rights:** Whose likeness is involved? Gates SAG-AFTRA (ratified 2026 TV/Theatrical §§64, 64.1) and state statutory consent protocols (e.g., CA AB 2602 / AB 1836).
+3. **Guild Compliance:** Who gets credit? Gates permissible agency levels (ratified 2026–2030 WGA, SAG-AFTRA, and DGA agreements).
+4. **Training-Data Licensing:** Is covered material training commercial GAI? Gates notice and bargaining obligations (WGA 2026 MBA Art. 72.G.2; SAG-AFTRA 2026 §64.1.D).
+5. **Statutory Transparency (EU AI Act & U.S. State Law):** Is output marked? Gates disclosure and provenance requirements (EU AI Act Art. 50, amended by Regulation (EU) 2026/1744; California AI Transparency Act SB 942 / AB 853 / SB 1000 for image, video, and audio).
 
 The intersection of all five determines what's actually allowed for any given project — and what it permits is market access: professional work concentrates at L3-L5, and configurations below L2 are locked out of professional markets entirely.
 
@@ -77,7 +77,7 @@ The intersection of all five determines what's actually allowed for any given pr
 - Your compliance capability is your market map
 - L4-L5 support with enterprise infrastructure = access to the full professional market
 - L0-L1 only = locked out of professional markets entirely
-- The EU AI Act's Article 50 transparency obligations became enforceable August 2, 2026
+- The EU AI Act's Article 50 transparency obligations took effect August 2, 2026 (with the pre-existing-system marking grace period expiring December 2, 2026 under Regulation (EU) 2026/1744), alongside California's AI Transparency Act (SB 942 / AB 853 / SB 1000) for multimodal outputs
 
 ## Key Insight
 

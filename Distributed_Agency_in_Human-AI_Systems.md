@@ -2,11 +2,11 @@
 
 ## Investigating Authorship in AI-Participated Creative Work
 
-> *A note on copyright: the three-zone model reflects current US Copyright Office guidance — the Zarya of the Dawn registration, the March 2023 statement of policy on AI-generated works, and the 2025 AI report on copyrightability. Copyright law in this area is actively evolving and varies by jurisdiction. This document offers a strategic and operational framework, not legal advice. For specific registration decisions, consult counsel or the published guidance directly.*
+> *A note on copyright: the three-zone model reflects current US Copyright Office guidance — the Zarya of the Dawn registration, the March 2023 statement of policy on AI-generated works, and the 2025 AI report on copyrightability — alongside federal case law through December 2026. Copyright law in this area is actively evolving and varies by jurisdiction. This document offers a strategic and operational framework, not legal advice. For specific registration decisions, consult counsel or the published guidance directly.*
 
 ---
 
-We have arrived at design crossroads where the objective is no longer the capability of the machine, but the preservation of the user. This critical inflection point demands a shift from efficiency-centered design to judgment-centered design.
+We have arrived at a design crossroads where the objective is no longer the capability of the machine, but the preservation of the user. This critical inflection point demands a shift from efficiency-centered design to judgment-centered design.
 
 If our systems are architected to amplify the human capacity for taste, imagination and creativity, AI becomes a catalyst for evolution. If, however, we design for the total removal of friction, we inadvertently design for the obsolescence of human thought and the erosion of our capacity to grow.
 
@@ -62,6 +62,7 @@ To accurately apply this framework, three distinctions regarding creative realit
 - [Related Work](#related-work)
 - [Subsequent Empirical Evidence](#subsequent-empirical-evidence)
 - [Limitations](#limitations)
+- [Conclusion](#conclusion)
 
 ---
 
@@ -87,7 +88,7 @@ flowchart TD
         W --> P
     end
     subgraph PII["Part II — Compliance and Market Access"]
-        C["Five compliance dimensions<br/>data · talent · guild · training-data · EU AI Act"]
+        C["Five compliance dimensions<br/>data · talent · guild · training-data · statutory transparency"]
         M["Market access<br/>professional work gates at L3+ · below L2 excluded"]
         C --> M
     end
@@ -293,9 +294,9 @@ The U.S. Copyright Office requires "significant human control" over the specific
 | L2-L3 (40-89%) | Documented copyright | Copyright attaches to preserved or contributed human authorship: upstream human-authored material perceptible in the output, or creative selection / coordination / arrangement / modification of AI-generated material. Chain of title must be visible. Prompts alone are not sufficient. |
 | L0-L1 (0-39%) | No copyright in output | Pure machine generation from prompts that do not provide sufficient control over expressive elements. Any underlying human-authored source retains its own copyright, but the output is not separately protected. |
 
-The threshold is two lines rather than a single wall: the **authorship floor** at L1↔L2 (where any human authorship can be claimed) and the **native authorship line** at L3↔L4 (where authorship is native rather than documented).
+The threshold is two lines rather than a single wall: the **authorship floor** at L1↔L2 (where any human authorship can be claimed) and the **native authorship line** at L3↔L4 (where authorship is native rather than documented). Federal case law is beginning to test both ends of the floor: on March 2, 2026, the U.S. Supreme Court denied certiorari in *Thaler v. Perlmutter* (No. 25-449), cementing the D.C. Circuit's holding that purely autonomous machine output (L0) lacks the statutory human authorship required for copyright, while *Allen v. Perlmutter* (No. 1:24-cv-02665, D. Colo., summary judgment briefing concluded 2026; ruling pending) directly tests whether iterative prompting and post-processing cross the L1↔L2 boundary.
 
-> *A note on copyright: the three-zone model reflects current US Copyright Office guidance — the Zarya of the Dawn registration, the March 2023 statement of policy on AI-generated works, and the 2025 AI report on copyrightability. Copyright law in this area is actively evolving and varies by jurisdiction. This document offers a strategic and operational framework, not legal advice. For specific registration decisions, consult counsel or the published guidance directly.*
+> *A note on copyright: the three-zone model reflects current US Copyright Office guidance — the Zarya of the Dawn registration, the March 2023 statement of policy on AI-generated works, and the 2025 AI report on copyrightability — alongside federal case law through December 2026. Copyright law in this area is actively evolving and varies by jurisdiction. This document offers a strategic and operational framework, not legal advice. For specific registration decisions, consult counsel or the published guidance directly.*
 
 ---
 
@@ -303,9 +304,9 @@ The threshold is two lines rather than a single wall: the **authorship floor** a
 
 Guild contracts require work to be "human-led," again, a qualitative standard. The framework maps this to the L4/L3 boundary: at L4-L5, the member remains the primary architect of the work, protecting "Written By" credit integrity. Falling below this line moves the creator from Director of the tool to Supervisor of machine output, complicating compensation and credit structures.
 
-### WGA 2023 MBA Key Provisions (Article 72)
+### WGA MBA Key Provisions (Article 72 — 2023 MBA, Preserved and Expanded in 2026 MBA)
 
-The WGA contract establishes a binary distinction—AI is not a writer—with specific terminology and asymmetric rules for studios vs. hired writers:
+The WGA contract (established in the 2023 MBA and carried forward in the 2026 MBA, ratified April 2026 for the May 2, 2026 – May 1, 2030 term) establishes a binary distinction—AI is not a writer—with specific terminology and asymmetric rules for studios vs. hired writers:
 
 | WGA Term | Definition | Framework Implication |
 |---|---|---|
@@ -318,7 +319,7 @@ The WGA contract establishes a binary distinction—AI is not a writer—with sp
 - **Art. 72.D:** Writers must obtain company consent before using GAI and follow company policies
 - **Art. 72.E:** Companies cannot require writers to use GAI software
 - **Art. 72.F:** WGA reserves the right to assert that using writers' material to train AI violates the MBA or applicable law
-- **Art. 72.G:** Semi-annual meetings between studios and Guild to review AI usage practices
+- **Art. 72.G:** Semi-annual meetings between studios and Guild to review AI usage practices; expanded in the 2026 MBA (Item 15) with written notice and remuneration-discussion obligations when covered literary material is licensed to non-affiliated third parties to train commercial GAI systems
 
 **The WGA position:** Neither traditional AI (CGI/VFX) nor generative AI (GAI) is a writer. No AI-generated material can be considered literary material. The WGA deliberately takes a binary approach—it does not define a spectrum of acceptable AI involvement. However, Article 72.C creates an asymmetry: when a hired writer uses GAI with company consent, the resulting written material *is* literary material regardless of how much AI was involved. This protects writer employment while preventing studios from replacing writers with AI. The framework provides the gradient the contract deliberately leaves unspecified, mapping where clean authorship (L4-L5) transitions to diluted claims that carry increasing risk even if contractually protected.
 
@@ -329,7 +330,7 @@ SAG-AFTRA's framework centers on performer agency through four requirements. The
 | Pillar | Right | Framework Mapping | 2026 TV/Theatrical Operationalization (Sec. 39) |
 |---|---|---|---|
 | **Transparency** | Know intended use of likeness | Legibility principle (users know where they stand) | "Articulable business reason" for scan-consent requests (64.I); strict notice/bargaining schedule for Synthetics (64.1.A); training-data licensing notice (64.1.D) |
-| **Consent** | Grant or deny permission (written, clear, reasonably specific) | Strategic agency (ability to opt out) | "No scan" replicas brought inside the EBDR consent regime (64.A.(1)); consent required for AI dubbing into other languages effective July 1, 2027 (64.B); strike-period consent integrity (64.F) |
+| **Consent** | Grant or deny permission (written, clear, reasonably specific) | Strategic agency (ability to opt out) | "No scan" replicas brought inside the EBDR consent regime (64.A.(1)); "scripted" digital alterations limited to script content provided on or before the performance date; consent required for AI dubbing into other languages effective July 1, 2027 (64.B); strike-period consent integrity (64.F) |
 | **Compensation** | Fair pay (on-scale with in-person performance) | Economic line protection | ICDR floor at day-performer rate plus residuals when used as a performance that would qualify a natural performer (64.A.(3)) |
 | **Control** | Set limits on how, when, where, how long | Tactical agency (control within the tool) | Producer security obligations (64.G); downstream transfer compliance with 21-day Union approval (64.H); narrow biometric data prohibition for fingerprint, palmprint, iris (64.D); absolute prohibition on nude/simulated-sexual depiction of minors via digital replica, including age-up/de-age (64.E, 43.E) |
 
@@ -379,7 +380,7 @@ Six domains. Two thresholds.
 | Domain | Standard Language | Framework Interpretation |
 |---|---|---|
 | Legal (USCO) | "Significant human control" | L4-L5 = native copyright; L2-L3 = documented copyright (chain of title required); L0-L1 = no copyright in output |
-| WGA (2023 MBA) | AI output ≠ "literary material" (Art. 72.B); writer with consent retains literary material status (Art. 72.C) | Studios: AI output excluded at all levels. Hired writers: protected at all levels, but L4-L5 carries least copyright risk |
+| WGA (2023 / 2026 MBA) | AI output ≠ "literary material" (Art. 72.B); writer with consent retains literary material status (Art. 72.C); training-data notice (2026 Art. 72.G.2) | Studios: AI output excluded at all levels. Hired writers: protected at all levels, but L4-L5 carries least copyright risk |
 | SAG-AFTRA (2026 TV/Theatrical §§64, 64.1; 2025 IMA for interactive) | Four Pillars: Transparency, Consent, Compensation, Control — operationalized with EBDR/ICDR definitions, ICDR scale + residuals floor, dubbing consent (2027), security/transfer/biometric obligations, and a "significant additional value" test for Synthetics in human roles | L4-L5 = pillars satisfied; L3 = enhanced consent; Synthetic in a human role requires bargained justification |
 | EU AI Act Art. 50 | "Assistive function" exempt; "substantially alter semantics" marked | L3-L5 = exempt; L0-L2 = marking required |
 | Cognitive | Creation vs. curation | L4-L5 = generating; L3 and below = selecting |
@@ -402,12 +403,15 @@ Two thresholds emerge. The **authorship floor** at L1↔L2 is the legal hard lin
 **References:**
 - U.S. Copyright Office, "Copyright Registration Guidance: Works Containing Material Generated by Artificial Intelligence" (2023)
 - U.S. Copyright Office, "Copyright and Artificial Intelligence, Part 2: Copyrightability" (January 2025)
-- WGA Artificial Intelligence Provisions (2023 MBA, Article 72)
+- *Thaler v. Perlmutter*, 130 F.4th 1039 (D.C. Cir. 2025), *cert. denied*, No. 25-449 (U.S. Mar. 2, 2026)
+- *Allen v. Perlmutter*, No. 1:24-cv-02665 (D. Colo., summary judgment briefing concluded 2026; ruling pending)
+- WGA Artificial Intelligence Provisions (2023 MBA, Article 72; preserved and expanded in 2026 MBA, ratified April 2026, term May 2, 2026 – May 1, 2030)
 - SAG-AFTRA AI Provisions and Four Pillars of Ethical AI (2025)
 - SAG-AFTRA 2025 Interactive Media Agreement (Digital Replica Definitions)
 - SAG-AFTRA 2026 TV/Theatrical Agreement, Codified Basic Agreement Sections 64 (Digital Replication and Alteration) and 64.1 (Generative Artificial Intelligence), with parallel Schedule X Part I §72 and Part II §67; adopted as MOA Item 39 (National Board approval May 11, 2026; MOA signed May 27, 2026; ratified June 4, 2026), term July 1, 2026 – June 30, 2030
-- EU AI Act, Article 50: Transparency Obligations (Regulation 2024/1689)
-- EU Code of Practice on Marking and Labelling AI-Generated Content (2025-2026)
+- DGA 2026 Basic Agreement and FLTTA (ratified June 2026), term July 1, 2026 – June 30, 2030
+- EU AI Act, Article 50: Transparency Obligations (Regulation (EU) 2024/1689), as amended by the Digital Omnibus on AI (Regulation (EU) 2026/1744, entered into force July 27, 2026)
+- European Commission / AI Office, *Code of Practice on Transparency of AI-Generated Content* (finalized June 10, 2026) and *Guidelines on Article 50 Transparency Obligations* (July 2026)
 
 ---
 
@@ -427,7 +431,7 @@ Consider a screenwriter who spends 41 hours on a project:
 - 4 hours on dramatic structure (L4)
 - 3 hours outlining scenes (L4)
 - 20 hours writing scenes with occasional AI suggestions (L3)
-- 6 hours using AI to polish dialogue (L2)
+- 5 hours using AI to polish dialogue (L2)
 
 If we score only the AI touchpoints, this writer appears to be L2-L3. But if we account for the full creative process, the weighted contribution tells a different story.
 
@@ -688,12 +692,12 @@ Five dimensions (data protection, talent rights, guild requirements, training-da
 | Dimension | Governing Body | Core Question | What It Gates |
 |---|---|---|---|
 | **Data Protection** | Enterprise IT / Legal | What can the AI see? | Infrastructure requirements |
-| **Talent Rights** | SAG-AFTRA / Performers | Whose likeness can it use? | Consent protocols |
+| **Talent Rights** | SAG-AFTRA / Performers / State Statutes (e.g., CA AB 2602, AB 1836) | Whose likeness can it use? | Consent protocols |
 | **Guild Compliance** | WGA / DGA / IATSE | Who gets credit and compensation? | Agency level permitted |
 | **Training Data Licensing** | WGA (2026 MBA, Art. 72) / SAG-AFTRA (2026 TV/Theatrical §64.1.D) | When can covered material or performances be licensed to train commercial GAI? | Notice and bargaining obligations to the relevant guild |
-| **International (EU AI Act)** | European Commission | Is output marked as AI-generated? | Disclosure and labeling requirements |
+| **Statutory Transparency (EU AI Act & U.S. State Law)** | European Commission / State Regulators (e.g., CA SB 942 / AB 853 / SB 1000) | Is output marked as AI-generated? | Disclosure, provenance, and labeling requirements |
 
-Each dimension independently constrains which agency levels (L0-L5) are permissible. The intersection of all five determines what's actually allowed for any given project. The training-data axis is structurally parallel to production-authorship compliance but governs a separate workflow: any license of covered literary material (WGA) or covered performances (SAG-AFTRA) to non-affiliated third parties for the purpose of training a public-facing, commercially available GAI system triggers written notice to the union and an obligation to meet and discuss remuneration on request. Whether training itself requires a license as a matter of copyright law is a separate, contested question — the United States' September 2026 Statement of Interest in the consolidated OpenAI copyright litigation argues that LLM training on copyrighted works is fair use — but the guild obligations are contractual and bind regardless of how that question resolves.
+Each dimension independently constrains which agency levels (L0-L5) are permissible. The intersection of all five determines what's actually allowed for any given project. The training-data axis is structurally parallel to production-authorship compliance but governs a separate workflow: any license of covered literary material (WGA) or covered performances (SAG-AFTRA) to non-affiliated third parties for the purpose of training a public-facing, commercially available GAI system triggers written notice to the union and an obligation to meet and discuss remuneration on request. Whether training itself requires a license as a matter of copyright law remains actively contested: in July 2026 a federal court granted final approval to the $1.5 billion *Bartz v. Anthropic* class settlement (following a summary judgment ruling separating transformative training on lawfully acquired copies from shadow-library piracy), while *Kadrey v. Meta* and major studio suits against Midjourney remain in litigation, and the United States' September 1, 2026 Statement of Interest in *In re OpenAI* argues that LLM training on copyrighted works is fair use (summary judgment briefing and ~22 amicus briefs, including submissions from WGA, SAG-AFTRA, CAA, and WME, closed in October–November 2026 with a ruling pending). Regardless of how courts resolve fair use, the guild obligations are contractual and bind independently.
 
 ---
 
@@ -705,7 +709,7 @@ What the AI can access depends on what you're willing to expose. The tiers and a
 |---|---|---|---|---|
 | **Standard** | Shared cloud | 90-day logs | Released/public | Any level for released/public material; L4-L5 only if unreleased IP is exposed |
 | **Enhanced** | Dedicated instances, CMEK | Zero retention | Development IP | L2-L5 |
-| **Maximum** | On-premise, air-gapped, TEE | Forensic watermarking | Tentpole/unreleased | All levels with controls |
+| **Maximum** | On-premise, air-gapped, TEE | Forensic watermarking | Tentpole/unreleased | All levels with controls (gated by Talent and Guild dimensions) |
 
 **The constraint:** You cannot run L2 tools on shared cloud infrastructure with unreleased IP. The data sensitivity gates your agency options before any other consideration.
 
@@ -734,7 +738,7 @@ Performer likeness triggers consent requirements that constrain agency levels.
 
 ### SAG-AFTRA Digital Replica and Synthetic Definitions
 
-For film and scripted television, the 2026 TV/Theatrical Agreement (Sections 64 and 64.1, ratified June 4, 2026) is the operative source; the 2025 Interactive Media Agreement remains operative for interactive scope.
+For film and scripted television, the ratified 2026 TV/Theatrical Agreement (Sections 64 and 64.1, ratified June 4, 2026; term July 1, 2026 – June 30, 2030) is the operative source; the 2025 Interactive Media Agreement remains operative for interactive scope.
 
 | Term | Definition | Consent / Compensation Requirement |
 |---|---|---|
@@ -745,7 +749,9 @@ For film and scripted television, the 2026 TV/Theatrical Agreement (Sections 64 
 | **Digital Replication** | Use of a Digital Replica of a real performer; counts as human performance for the §64.1.A "significant additional value" comparison | Inherits the consent regime of the underlying EBDR or ICDR |
 | **Objectively Identifiable** | Replica must be recognizable as the performer, including in character roles (IMA) | Usage reports required |
 
-**Consent architecture (2026 TV/Theatrical):** Consent must fit a "reasonably specific description" and is invalidated when use exceeds it. Consent is structurally suspended during a strike: producers may not use a performer or background actor's digital replica in any circumstance where consent would be required and the worker could refuse to render services (§64.F). Use of a digital replica to dub a performance into another language now requires consent for motion pictures commencing principal photography on or after July 1, 2027 (§64.B), reversing the prior default.
+**Consent architecture (2026 TV/Theatrical):** Consent must fit a "reasonably specific description" and is invalidated when use exceeds it. "Scripted" digital alterations are strictly limited to script content provided to the performer on or before the date they performed the scene, preventing retroactive script rewrites from justifying AI performance changes. Consent is structurally suspended during a strike: producers may not use a performer or background actor's digital replica in any circumstance where consent would be required and the worker could refuse to render services (§64.F). Use of a digital replica to dub a performance into another language now requires consent for motion pictures commencing principal photography on or after July 1, 2027 (§64.B), reversing the prior default.
+
+**Statutory digital replica backdrop:** Talent rights are no longer enforced by guild contracts alone. California statutes already bind non-guild as well as guild productions: **AB 2602** voids overbroad digital-replica contract clauses lacking a "reasonably specific description" and independent legal or union representation, and **AB 1836** prohibits unauthorized commercial digital replicas of deceased personalities without estate consent. At the federal level, the bipartisan **NO FAKES Act** (S. 4591 / H.R. 8915) passed unanimously out of the Senate Judiciary Committee on June 18, 2026, and remains pending enactment as of December 2026. Meanwhile, federal preemption efforts — Executive Order 14365 (December 11, 2025) and the White House's March 2026 *National AI Legislative Framework*, backed by a DOJ AI Litigation Task Force — target state AI statutes for preemption, creating live constitutional tension over state rules; however, state digital-replica statutes remain operative absent Congressional preemption or court injunctions.
 
 **Operational obligations on producers:**
 - *Security* (§64.G): limit access to digital replicas to persons with a legitimate business need; use commercially reasonable efforts to prevent unauthorized access, use, or copying.
@@ -792,25 +798,25 @@ Note: The WGA deliberately avoids defining a spectrum of acceptable AI involveme
 
 **Other guild constraints:**
 
-- SAG-AFTRA: Cannot replace performance with generation; under 2026 TV/Theatrical §64.1.A, a Synthetic in a human role requires a demonstrable "significant additional value" beyond what a Digital Replica of a real performer could provide, with notice, bargaining, and arbitration remedies attached
-- DGA: Cannot automate directorial decisions
-- IATSE: Cannot displace craft work with AI output
+- **SAG-AFTRA (2026 TV/Theatrical Agreement, term July 1, 2026 – June 30, 2030):** Cannot replace performance with generation; under §64.1.A, a Synthetic in a human role requires a demonstrable "significant additional value" beyond what a Digital Replica of a real performer could provide, with notice, bargaining, and arbitration remedies attached.
+- **DGA (2026 Basic Agreement and FLTTA, ratified June 2026, term July 1, 2026 – June 30, 2030):** Reaffirms that GAI is not a person, bars studios from unilateral GAI integration that bypasses directorial creative control across prep, production, and post, mandates director consultation and oversight over AI-generated creative elements, and maintains semi-annual studio–Guild GAI meetings.
+- **IATSE:** Cannot displace craft work with AI output.
 
-**The L3 gray zone:** Currently being negotiated (2025-2026). Human-led with AI suggestion may be acceptable with documentation. The burden of proof is on the production to demonstrate human creative control.
+**The L3 gray zone:** The 2026–2030 WGA, SAG-AFTRA, and DGA agreements closed without codifying a numeric or tiered spectrum for "human-led" work. As a result, L3 remains an operational compliance gray zone governed by process documentation, company policy, and arbitration practice until the 2030 renegotiation cycle. The burden of proof sits on the production to demonstrate human creative control.
 
 ---
 
-### Dimension 5: EU AI Act (International Compliance Layer)
+### Dimension 5: Statutory Transparency (EU AI Act & U.S. State Law)
 
-The EU AI Act (Regulation 2024/1689) adds a fifth compliance dimension for any content distributed in European markets. Article 50 establishes transparency obligations that align with (and validate) the framework's layer distinctions.
+The EU AI Act (Regulation (EU) 2024/1689, as amended by the Digital Omnibus on AI, Regulation (EU) 2026/1744) and emerging U.S. state statutes add a fifth compliance dimension for content distributed in European or California markets. Article 50 of the EU AI Act establishes transparency obligations that align with (and validate) the framework's layer distinctions.
 
 ### Article 50 Key Provisions
 
 | Provision | Requirement | Framework Mapping |
 |---|---|---|
 | **50(1)** | Disclose AI interaction to users | Transparency at all layers |
-| **50(2)** | Mark AI-generated outputs in machine-readable format | L0-L2 requires marking |
-| **50(4)** | Deployers disclose deep fakes; creative exception for artistic works | Artistic work at any layer: non-intrusive disclosure; provider marking under 50(2) unaffected |
+| **50(2)** | Mark AI-generated outputs in machine-readable format (provider duty) | L0-L2 requires marking; L3-L5 exempt as assistive function |
+| **50(4)** | Disclose deep fakes; disclose AI-generated/manipulated text on matters of public interest absent human editorial responsibility; artistic/creative/fictional carve-out | Carve-out turns on the nature of the work (non-intrusive disclosure for evidently artistic/creative/fictional works at any layer; editorial-responsibility exemption for human-reviewed public-interest text) |
 | **50(5)** | Clear disclosure at first interaction | Legibility principle |
 
 ### The "Assistive Function" Exemption
@@ -824,17 +830,17 @@ This maps to the L3-L5 range:
 | **L0-L2** | Marking required | AI substantially alters semantics; generates content |
 | **L3-L5** | Assistive function exemption applies | Human controls semantics; AI assists without substantial alteration |
 
-The EU implicitly recognizes a spectrum. "Substantially alter semantics" is the threshold language our framework operationalizes: the L2/L3 boundary (roughly 70%, where the human drafts and the machine proposes bounded suggestions) gives this vague standard a measurable line. This mapping is the framework's proposal, not Commission guidance.
+The EU implicitly recognizes a spectrum. "Substantially alter semantics" is the threshold language this framework operationalizes: the **L2/L3 boundary (~70%)** gives that standard a measurable threshold (distinct from the **90% professional safe harbor at L3/L4**, where native copyright and guild "human-led" standards converge). This mapping is the framework's proposal, not Commission guidance. The European Commission's finalized *Code of Practice on Transparency of AI-Generated Content* (June 10, 2026) and *Guidelines on Article 50 Transparency Obligations* (July 2026) reinforce this boundary, distinguishing standard editing aids (spell-check, syntax/style suggestions, minor localized adjustments) from generative expansion that alters core semantics.
 
 ### Creative Content Exception
 
 "Where the content forms part of an evidently artistic, creative, satirical, fictional or analogous work or programme, the transparency obligations are limited to disclosure of the existence of such generated or manipulated content in an **appropriate manner that does not hamper the display or enjoyment of the work**."
 
-This carve-out sits inside Article 50(4), the deployer's deep-fake disclosure duty. It applies to artistic work at any agency level and does not touch the provider's Article 50(2) marking obligation. For professional creative work, disclosure is therefore non-intrusive (end credits rather than on-screen labels), but the two duties stack: the tool vendor still marks L0-L2 output, and the production still discloses. The EU distinguishes informational content (strict disclosure) from artistic work (flexible disclosure), which is consistent with the compliance analysis that professional creative contexts operate under different rules.
+This deployer-side carve-out turns on the **nature of the work** (evidently artistic, creative, satirical, or fictional), not on whether the production operated at L4-L5. Even an L2 fictional work containing a deep fake qualifies for non-intrusive disclosure (such as end-credits attribution rather than on-screen watermarks), though provider-side Article 50(2) machine-readable marking still applies at L0-L2. Separately, for AI-generated or manipulated *text* published to inform the public on matters of public interest, Article 50(4) exempts deployers when the content has undergone human review or editorial control and a natural or legal person holds editorial responsibility.
 
 ### Timeline
 
-Article 50 transparency obligations became enforceable **August 2, 2026**. Tools serving European markets must implement marking systems for L0-L2 outputs while L3-L5 assistive tools remain exempt.
+Article 50 transparency obligations became enforceable **August 2, 2026**, supported by the finalized *Code of Practice on Transparency of AI-Generated Content* (June 10, 2026) and the Commission's *Guidelines on Article 50* (July 2026). The **Digital Omnibus on AI (Regulation (EU) 2026/1744)**, which entered into force **July 27, 2026**, did not postpone Article 50 generally, but granted a narrow transitional grace period until **December 2, 2026** for Article 50(2) machine-readable marking on generative AI systems already placed on the market before August 2, 2026. With that grace period now expired, both new and legacy tools serving European markets must implement marking systems for L0-L2 outputs while L3-L5 assistive tools remain exempt.
 
 ### Who Carries Which Obligation
 
@@ -843,7 +849,7 @@ Article 50 splits its burden by role, and the split matters for productions:
 | Role | Obligation | What It Means in Production |
 |---|---|---|
 | **Provider** (tool vendor) | 50(2): machine-readable marking of synthetic output | The watermarking burden lands on tool builders, not studios |
-| **Deployer** (production) | 50(4): disclose deep fakes | Digital replicas, de-aging, and voice clones of real performers meet the Act's deep-fake definition even with performer consent |
+| **Deployer** (production) | 50(4): disclose deep fakes (and public-interest AI text absent human editorial responsibility) | Digital replicas, de-aging, and voice clones of real performers meet the Act's deep-fake definition even with performer consent |
 
 For content within the artistic/creative carve-out, deployer disclosure is satisfied "in an appropriate manner that does not hamper the display or enjoyment of the work," which in practice means end-credits disclosure, not on-screen watermarks. SAG-AFTRA consent (Dimension 2) and EU statutory disclosure are separate, stacking obligations: consent does not remove the disclosure duty, and disclosure does not substitute for consent.
 
@@ -853,7 +859,11 @@ Three boundary clarifications from the regulation's text:
 - **Reach is extraterritorial.** The Act applies to providers and deployers outside the EU when a system's output is used in the Union. US production workflows serving European audiences are in scope.
 - **The model layer is regulated separately.** Since August 2, 2025, providers of general-purpose AI models placed on the market from that date must maintain a copyright-compliance policy honoring text-and-data-mining opt-out reservations (Article 53(1)(c)) and publish a "sufficiently detailed summary" of training content (Article 53(1)(d)). This is a summary obligation, not source-level disclosure. Models already on the market before August 2, 2025 have until August 2, 2027 to comply (Article 111(3)). It parallels the WGA and SAG-AFTRA training-data notice provisions as a compliance track governing what goes *into* models, independent of the agency configuration of what comes out.
 
-Adjacent but distinct: the Act's emotion-recognition prohibition in the workplace (Article 5(1)(f), in force February 2025) and its high-risk classification of recruitment and selection AI (Annex III 4(a), from August 2026) reach casting and audition screening tools. Those provisions govern employment decisions about people, not authorship of creative work; they sit outside this framework's scope and are noted here so the two compliance conversations are not conflated.
+Adjacent but distinct: the Act's emotion-recognition prohibition in the workplace (Article 5(1)(f), in force February 2025), the Digital Omnibus's Article 5 expansion targeting AI-generated non-consensual intimate imagery ("nudification" tools, effective December 2, 2026), and the high-risk classification of recruitment and selection AI (Annex III 4(a), **deferred to December 2, 2027** under Regulation (EU) 2026/1744) reach casting, audition screening, and prohibited synthetic media tools. Those provisions govern employment decisions and banned practices rather than authorship of creative work; they sit outside this framework's scope and are noted here so the compliance conversations are not conflated.
+
+### U.S. State-Level Statutory Transparency: California AI Transparency Act
+
+Statutory provenance marking is no longer exclusively European. The **California AI Transparency Act** (SB 942, as amended by AB 853) became **operative on August 2, 2026**, requiring covered generative AI providers to embed latent machine-readable provenance disclosures and supply free detection tools for AI-generated **image, video, and audio** outputs (text-only outputs remain excluded). On **September 30, 2026**, California enacted **SB 1000** as an urgency statute taking immediate effect, eliminating the prior 1-million-monthly-user threshold so that *any* publicly accessible generative AI system offered in California is covered. While this framework centers on text generation — where EU AI Act Article 50 remains the operative statutory marking regime — multimodal pre-visualization and production tool builders operating in Hollywood's home jurisdiction now face parallel statutory provenance obligations in both the EU and California.
 
 ---
 
@@ -863,9 +873,13 @@ The training-data dimension governs what goes *into* models rather than what com
 
 ### Private Ordering on the Model Layer
 
-The model-layer track described above is not governed by statute alone. On August 17, 2026, the Motion Picture Association and ByteDance signed a memorandum of understanding covering the Seedance video and Seedream image models and their outputs on TikTok, CapCut, and Dreamina, the first agreement between the MPA and an AI developer. It followed a February 2026 cease-and-desist over Seedance 2.0 outputs that reproduced recognizable performers. Its published mechanisms are provenance and filtering measures — watermarking, C2PA content credentials, face-blocking, and output filters — shipped in Seedance 2.5 and Seedream 5.0 Pro. Commercial terms were not disclosed.
+The model-layer track described above is not governed by statute alone. Two distinct private-ordering patterns emerged in late 2026:
 
-The MOU is neither a licensing regime nor a standard, and it is noted here for two structural reasons rather than as an anchor. First, it is the earliest instance of the input-and-output provenance track being governed by negotiated private agreement rather than by statute or collective bargaining. Second, no guild was party to it: the MPA represents studios, and the likeness protections it secured guard studio-controlled IP, leaving performer consent, compensation, and control where SAG-AFTRA's Sections 64 and 64.1 put them. A rightsholder agreement covering likeness-adjacent output is not a substitute for Dimension 2 compliance, and neither party has claimed it is.
+First, **output-governance agreements with consumer generators.** On August 17, 2026, the Motion Picture Association and ByteDance signed a memorandum of understanding covering the Seedance video and Seedream image models and their outputs on TikTok, CapCut, and Dreamina, the first agreement between the MPA and an AI developer. It followed a February 2026 cease-and-desist over Seedance 2.0 outputs that reproduced recognizable performers. Its published mechanisms are provenance and filtering measures — watermarking, C2PA content credentials, face-blocking, and output filters — shipped in Seedance 2.5 and Seedream 5.0 Pro. Commercial terms were not disclosed.
+
+Second, **private, IP-isolated studio models.** On November 9, 2026, Disney and Adobe announced a multi-year partnership deploying Adobe's *Firefly Foundry* to build private custom models trained exclusively on Disney-owned characters, styles, and environments for studio, Imagineering, and ESPN workflows. Alongside earlier studio content-licensing deals (such as Disney–OpenAI for *Sora*) and fall 2026 licensing pitches by major model developers, these arrangements separate the *IP posture* problem (training only on cleared, studio-owned libraries inside dedicated infrastructure) from consumer-scale scraping.
+
+Neither pattern is a substitute for agency-layer or guild compliance, and both carry structural boundaries. The MPA–ByteDance MOU is neither a licensing regime nor a standard: no guild was party to it, and the likeness protections it secured guard studio-controlled IP, leaving performer consent, compensation, and control where SAG-AFTRA's Sections 64 and 64.1 and California AB 2602/1836 put them. Private studio models resolve Dimension 1 (data isolation) and IP-input risk, yet an output generated at L0–L1 inside a private studio model still faces the same USCO authorship floor and guild production rules as any other L0–L1 configuration.
 
 ---
 
@@ -877,8 +891,10 @@ The compliance dimensions don't just constrain; they define where different cont
 |---|---|---|---|---|
 | Tentpole film, A-list cast, guild production | Maximum | Tier 3 | Full compliance | L4-L5 only, on-premise |
 | Streaming series, development phase, guild | Enhanced | Tier 1-2 | Full compliance | L3-L5, dedicated cloud |
-| Independent film, no stars, non-guild | Standard | Tier 0-1 | N/A | L2-L5, standard cloud |
+| Independent film, no stars, non-guild | Standard | Tier 0-1* | N/A | L2-L5, standard cloud |
 | Social content, stock footage, no talent | Standard | Tier 0 | N/A | Any level |
+
+*\*Even in non-guild productions, state statutory digital-replica laws (such as California AB 2602 and AB 1836) bind whenever recognizable living or deceased performers are digitally replicated.*
 
 ---
 
@@ -896,19 +912,23 @@ Compliance requirements become product positioning. Serving guild-covered profes
 
 ### The Decision Flowchart
 
-For any project, walk through:
+For any project, walk through all five compliance dimensions:
 
 1. **What's the most sensitive data involved?** → Sets infrastructure tier
-2. **Does it involve recognizable talent?** → Sets consent tier
+2. **Does it involve recognizable talent or digital replicas?** → Sets SAG-AFTRA and statutory consent tier
 3. **Is it guild-covered work?** → Sets minimum agency level
+4. **Does distribution reach the EU or California (for multimodal outputs)?** → Sets statutory marking and disclosure obligations (EU AI Act Art. 50; CA SB 942 / AB 853 / SB 1000)
+5. **Will covered material or performances be licensed to third parties for commercial GAI training?** → Triggers independent guild notice and bargaining obligations (WGA Art. 72.G; SAG-AFTRA §64.1.D)
 
-The most restrictive requirement wins.
+Among the agency-gating dimensions, the most restrictive requirement wins.
 
 **Example:**
 
 - Streaming series (Enhanced data tier)
 - AI-altered performances by recognizable actors (Tier 2 consent)
 - WGA-covered (Guild compliance required)
+- EU-inclusive distribution (Art. 50 assistive-function exemption applies at L3-L5)
+- No third-party training license (no notice trigger)
 - **Result:** L3-L5 permitted, dedicated cloud minimum, standard consent required
 
 ---
@@ -951,30 +971,23 @@ Know what you're building for, or what you're locked out of.
 
 ---
 
-### Conclusion
-
-The question was never "Does AI write?"
-
-The question is: **where on the spectrum does your system operate, and what does that configuration permit?**
-
-| If You Know... | You Can... |
-|---|---|
-| Your agency level (L0-L5) | Assess your authorship risk |
-| Your compliance position | Know which work you can serve |
-| The behavioral constraints | Defend against invisible erosion |
-
-Agency is a dial, not a switch. The dial setting determines everything else.
-
----
-
 **References:**
 - SAG-AFTRA TV/Theatrical Contract, AI Provisions (2023)
 - SAG-AFTRA 2025 Interactive Media Agreement (Digital Replica definitions; Four Pillars)
 - SAG-AFTRA 2026 TV/Theatrical Agreement, Codified Basic Agreement Sections 64 (Digital Replication and Alteration) and 64.1 (Generative Artificial Intelligence), with parallel Schedule X Part I §72 and Part II §67; adopted as MOA Item 39 (National Board approval May 11, 2026; MOA signed May 27, 2026; ratified June 4, 2026), term July 1, 2026 – June 30, 2030
-- WGA Minimum Basic Agreement, AI Provisions (2023)
-- 2026 WGA–AMPTP Theatrical and Television Basic Agreement (Memorandum of Agreement, April 4, 2026), Item 15
+- WGA Minimum Basic Agreement, AI Provisions (2023, Article 72)
+- 2026 WGA–AMPTP Theatrical and Television Basic Agreement (Memorandum of Agreement, April 4, 2026; ratified April 2026), Item 15 (Article 72.G), term May 2, 2026 – May 1, 2030
+- DGA 2026 Basic Agreement and FLTTA (ratified June 2026), term July 1, 2026 – June 30, 2030
+- California AB 2602 (digital replica contracts) and AB 1836 (posthumous digital replicas), Cal. Lab. Code § 927 & Cal. Civ. Code § 3344.1
+- California AI Transparency Act (SB 942, as amended by AB 853, operative August 2, 2026, and SB 1000, enacted September 30, 2026)
+- NO FAKES Act (S. 4591 / H.R. 8915, advanced by Senate Judiciary Committee June 18, 2026; pending enactment)
+- Executive Order 14365, *Ensuring a National Policy Framework for Artificial Intelligence* (December 11, 2025), and White House *National AI Legislative Framework* (March 2026)
+- European Parliament and Council, Regulation (EU) 2024/1689 (AI Act) and Regulation (EU) 2026/1744 (Digital Omnibus on AI, entered into force July 27, 2026)
+- European Commission / AI Office, *Code of Practice on Transparency of AI-Generated Content* (June 10, 2026) and *Guidelines on Article 50 Transparency Obligations* (July 2026)
 - Motion Picture Association & ByteDance, Memorandum of Understanding on IP protection for AI video and image generation models (announced August 17, 2026; terms not publicly disclosed)
-- Statement of Interest of the United States, *In re OpenAI, Inc. Copyright Infringement Litigation*, No. 25-md-3143 (SHS) (S.D.N.Y. Sept. 1, 2026), ECF No. 1682 (arguing LLM training on copyrighted works is fair use; filed under 28 U.S.C. § 517)
+- The Walt Disney Company & Adobe, Multi-Year Strategic AI Partnership (*Firefly Foundry* private models, announced November 9, 2026)
+- *Bartz v. Anthropic PBC*, No. 3:24-cv-05417 (N.D. Cal., $1.5 billion class settlement granted final approval July 20, 2026)
+- Statement of Interest of the United States, *In re OpenAI, Inc. Copyright Infringement Litigation*, No. 25-md-3143 (SHS) (S.D.N.Y. Sept. 1, 2026), ECF No. 1682 (arguing LLM training on copyrighted works is fair use; filed under 28 U.S.C. § 517; summary judgment briefing and amicus submissions closed Oct–Nov 2026, ruling pending)
 - GDPR Article 32: Security of Processing
 - SOC 2 Type II Compliance Standards (AICPA)
 
@@ -1000,10 +1013,10 @@ Agency preservation operates on two levels: what you can do *within* a tool (tac
 |---|---|---|
 | **Interruption** | Human oversight (EU AI Act Art. 14; a high-risk-system requirement, applied here as a design principle) | Stop generation mid-stream. Prevent runaway output. |
 | **Direction** | "Human-led creative process" (WGA) | Steer what the AI produces. Set constraints before generation. |
-| **Editing** | "Significant human control" (USCO) | Modify AI output before finalization. Transform machine suggestion into human expression. |
+| **Editing** | "Significant human control" (USCO) | Modify, select, coordinate, or arrange AI output before finalization. Transform machine suggestion into human expression. |
 | **Configuration** | "Adjustable automation levels" (ISO/IEC) | Control AI involvement level. Scale from L5 to L2 as needed. |
 
-**The USCO Test:** The U.S. Copyright Office requires demonstrable human control over the "specific expression." Editing is the mechanism that transforms AI-generated text into copyrightable human expression. Without editing capability, you're selecting, not authoring.
+**The USCO Test:** The U.S. Copyright Office requires demonstrable human control over the "specific expression." Per the Office's January 2025 guidance, this can be established through assistive use of AI, perceptible human-authored inputs in the output, or creative selection, coordination, arrangement, or modification of AI-generated material. While creative selection or arrangement can support a documented claim, editing capability remains the strongest mechanism: it transforms AI-generated text into human expression and produces the cleanest chain of title under registration scrutiny.
 
 **The WGA Standard:** Guild contracts require the creative process to be "human-led." Direction and interruption establish that the human initiates and can halt the process, not merely react to machine output.
 
@@ -1030,7 +1043,7 @@ Research on machine translation post-editing, code completion (GitHub Copilot st
 
 With the same model and the same user, changing the default changes the agency.
 
-**Legal Implication:** Publish mode makes "significant human control" harder to demonstrate. If the default is acceptance, the human's role shifts from *author* to *curator*, and curation alone does not satisfy USCO requirements.
+**Legal Implication:** Publish mode makes "significant human control" harder to demonstrate. If the default is acceptance, the human's role shifts from *author* toward *passive curator*; USCO's January 2025 guidance recognizes *creative* selection and arrangement, but passive acceptance of auto-inserted output does not satisfy that standard.
 
 ---
 
@@ -1102,8 +1115,8 @@ With the same model and the same user, changing the default changes the agency.
 |---|---|---|
 | USCO "significant human control" | Editing + Direction | Ownership clarity |
 | WGA "human-led creative process" | Direction + Interruption | Platform alternatives |
-| EU AI Act "meaningful oversight" | Interruption + Configuration | Data portability |
-| SAG-AFTRA 2026 TV/Theatrical §§64, 64.1 (EBDR scan consent; ICDR scale floor + residuals; dubbing consent eff. 2027; strike; security; transfer; biometric; Synthetic "significant additional value" test; training-data licensing notice) | Consent management + scan flow + replica security and access controls | Transferability of consent terms; ability to migrate without violating §64.H transfer compliance |
+| EU AI Act "meaningful oversight" & Article 50 transparency (plus CA SB 942 / AB 853 / SB 1000 for multimodal) | Interruption + Configuration + machine-readable provenance marking for L0-L2 | Data portability |
+| SAG-AFTRA ratified 2026 TV/Theatrical §§64, 64.1 & CA AB 2602/1836 (EBDR scan consent; tightened scripted-alteration limits; ICDR scale floor + residuals; dubbing consent eff. 2027; strike; security; transfer; biometric; Synthetic "significant additional value" test; training-data licensing notice) | Consent management + scan flow + replica security and access controls | Transferability of consent terms; ability to migrate without violating §64.H transfer compliance |
 | GDPR data subject rights | N/A | Export + Data control |
 
 ---
@@ -1122,7 +1135,7 @@ Professional-grade AI assistance requires both: control within the tool *and* th
 - U.S. Copyright Office, "Copyright Registration Guidance: Works Containing Material Generated by Artificial Intelligence" (2023)
 - U.S. Copyright Office, "Copyright and Artificial Intelligence, Part 2: Copyrightability" (January 2025)
 - EU AI Act, Article 14: Human Oversight (2024; applies to high-risk AI systems)
-- WGA Minimum Basic Agreement, AI Provisions (2023)
+- WGA Minimum Basic Agreement, AI Provisions (2023 MBA, Article 72; preserved and expanded in 2026 MBA)
 - GDPR Article 20: Right to Data Portability (personal data provided by the data subject)
 - Johnson, E.J. & Goldstein, D. (2003). Do Defaults Save Lives? *Science*, 302(5649), 1338-1339.
 - Vaithilingam, P., Zhang, T., & Glassman, E.L. (2022). Expectation vs. Experience: Evaluating the Usability of Code Generation Tools. *CHI EA '22*.
@@ -1394,7 +1407,7 @@ Stated plainly, so the framework's claims can be weighed at their actual strengt
 
 **The numeric apparatus is designed, not measured.** The layer ranges are communication devices; the 90% threshold is a proposed operationalization of a convergence argument; the contribution weights are defaults encoding a stated principle. Each is labeled as such where it appears. None has been validated against registration outcomes, arbitration decisions, or controlled studies. The propositions (P1-P6) specify what such validation would test.
 
-**The legal analysis is US-centric and time-bound.** The copyright zones track USCO guidance through the January 2025 report; guild mappings track the 2023 MBA and the 2026 agreements; the EU AI Act mapping tracks Article 50's text, with enforcement practice only now accumulating (obligations enforceable from August 2, 2026). Other jurisdictions draw different lines. The framework's structure is designed to survive doctrinal drift — layers can be re-anchored when standards move — but every specific mapping carries a date.
+**The legal analysis is US-centric and time-bound.** The copyright zones track USCO guidance through the January 2025 report alongside federal case law through December 2026 (*Thaler v. Perlmutter*, cert. denied March 2026; *Allen v. Perlmutter*, pending); guild mappings track the ratified 2026–2030 WGA, SAG-AFTRA, and DGA agreements; statutory transparency tracks EU AI Act Article 50 (amended by the Digital Omnibus, Regulation (EU) 2026/1744, with the pre-existing-system marking grace period expiring December 2, 2026) and California's AI Transparency Act (SB 942 / AB 853 / SB 1000). Other jurisdictions draw different lines. The framework's structure is designed to survive doctrinal drift — layers can be re-anchored when standards move — but every specific mapping carries a date.
 
 **Scope is text-based generation, pre-visualization.** Voice, likeness, and visual generation enter only where they intersect writing. The three axes (who initiates, who produces expression, who selects and approves) should transfer to other modalities; the legal anchors will not transfer unchanged.
 
@@ -1404,9 +1417,25 @@ Stated plainly, so the framework's claims can be weighed at their actual strengt
 
 ---
 
+# Conclusion
+
+The question was never "Does AI write?"
+
+The question is: **where on the spectrum does your system operate, and what does that configuration permit?**
+
+| If You Know... | You Can... |
+|---|---|
+| Your agency level (L0-L5) | Assess your authorship risk |
+| Your compliance position | Know which work you can serve |
+| The behavioral constraints | Defend against invisible erosion |
+
+Agency is a dial, not a switch. The dial setting determines everything else.
+
+---
+
 > **Author:** Mark Ghuneim
 > **Organization:** Narrative.new℠
-> **Version:** 1.5 | August 2026
+> **Version:** 1.6 | December 2026
 >
 > With acknowledgments to Charlotte Cotton, Yair Landau, and Elliot Swan for their contributions through dialogue.
 >

@@ -2,7 +2,7 @@
 
 **A framework for measuring authorship distribution in AI-participated creative work.**
 
-By Mark Ghuneim | [Narrative.new](https://narrative.new) | Version 1.5 | August 2026 | License: CC BY 4.0
+By Mark Ghuneim | [Narrative.new](https://narrative.new) | Version 1.6 | December 2026 | License: CC BY 4.0
 
 ---
 
@@ -10,7 +10,7 @@ By Mark Ghuneim | [Narrative.new](https://narrative.new) | Version 1.5 | August 
 
 A six-layer model (L0-L5) that maps qualitative standards like "human-led" and "significant human control" to operational configurations. It synthesizes:
 
-- **Legal requirements** — USCO, EU AI Act Article 50
+- **Legal requirements** — USCO, federal copyright case law, EU AI Act Article 50, and U.S. state statutes (California AI Transparency Act & digital-replica laws)
 - **Professional standards** — WGA, SAG-AFTRA, DGA
 - **Cognitive research** — on human-AI interaction and creative intent
 - **Market access** — the compliance constraints that determine which work a configuration can serve
@@ -43,4 +43,4 @@ Use the **Cite this repository** button on GitHub (powered by [`CITATION.cff`](C
 
 ---
 
-> *A note on copyright: the three-zone model reflects current US Copyright Office guidance — the Zarya of the Dawn registration, the March 2023 statement of policy on AI-generated works, and the 2025 AI report on copyrightability. Copyright law in this area is actively evolving and varies by jurisdiction. This document offers a strategic and operational framework, not legal advice. For specific registration decisions, consult counsel or the published guidance directly.*
+> *A note on copyright: the three-zone model reflects current US Copyright Office guidance — the Zarya of the Dawn registration, the March 2023 statement of policy on AI-generated works, and the 2025 AI report on copyrightability — alongside federal case law through December 2026. Copyright law in this area is actively evolving and varies by jurisdiction. This document offers a strategic and operational framework, not legal advice. For specific registration decisions, consult counsel or the published guidance directly.*
